@@ -40,7 +40,7 @@ Only upload these files when update 1.29 has gone live.
 Stop your server.
 
 To install these files, firstly make sure you make backups of any custom files or settings you might also need. Then reset you server mission files to default / vanilla files.
-Then (if you are going to use it) upload cfggameplay.xml OVER THE TOP OF & IN THE SAME FOLDER THE ORGINAL VERSION OF THIS FILE.
+Then (if you are going to use it) upload cfggameplay.json OVER THE TOP OF & IN THE SAME FOLDER THE ORGINAL VERSION OF THIS FILE.
 
 On console you already have a "custom" folder inside the mission folder on your server. ON PC YOU MUST MAKE ONE, eg: mpmissions\dayzOffline.chernarusplus\custom
 
